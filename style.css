@@ -75,10 +75,8 @@ h1{font-size:clamp(44px,6.5vw,94px);line-height:.98;letter-spacing:-.038em}
 
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:64px 28px;grid-auto-flow:dense}
 .card{grid-column:span 2;display:flex;flex-direction:column;gap:8px}
-.card.wide{grid-column:span 4}
+.card.wide{grid-column:span 3}
 .cover{position:relative;display:block;width:100%;padding:0;border:0;border-radius:5px;overflow:hidden;background:var(--raise);aspect-ratio:16/10;margin-bottom:12px;transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out,box-shadow .4s}
-.card.wide .cover{aspect-ratio:auto;min-height:clamp(280px,25vw,350px);flex:1}
-.roomy .card:nth-child(-n+4) .cover{flex:1 0 auto}
 .card:hover .cover{box-shadow:0 30px 60px -20px #000}
 .card:hover .cover img{transform:scale(1.05)}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
@@ -202,7 +200,6 @@ dialog[open]::backdrop{animation:dim .3s}
 
 @media(max-width:1000px){
   .card,.card.wide{grid-column:span 3}
-  .card.wide .cover,.roomy .card:nth-child(-n+4) .cover{aspect-ratio:16/10;min-height:0;flex:none}
   .card.wide h3{font-size:22px}
   .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
   .quotes{columns:2}.jobs ul{grid-template-columns:repeat(2,minmax(0,1fr))}

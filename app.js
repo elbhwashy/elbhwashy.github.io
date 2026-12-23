@@ -71,7 +71,6 @@
     const shown = PROJECTS.filter(p => (cat === 'all' || p.cats.includes(cat)) && (run === 'any' || p.runs.includes(run)) && words.every(w => text(p).includes(w)));
     const roomy = cat === 'all' && run === 'any' && !words.length;
     const list = roomy && !all ? shown.slice(0, FIRST) : shown;
-    grid.classList.toggle('roomy', roomy);
     order = shown.length ? shown : PROJECTS;
     $('#more').hidden = list.length === shown.length;
     $('#more button').textContent = `Show all ${shown.length} projects`;

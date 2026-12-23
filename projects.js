@@ -31,16 +31,16 @@ const DEVICES = [
 
 const PROJECTS = [
   {
-    id: 'safety-hazards', title: 'Safety Hazards Training', year: '2022', cats: ['training'], runs: ['pc', 'vr', 'mobile'], wide: true,
-    summary: 'Ten construction-site scenarios where trainees spot a hazard, hear the correct procedure from a virtual supervisor, then carry it out themselves.',
-    details: 'A training simulator for employees, engineers and site workers, and the largest project from my full-time years. It recreates the risks of industrial, construction and operational workplaces so that people can practise the safe response without real danger. An Arabic-speaking supervisor introduces each scenario and the trainee can replay the explanation.',
-    features: ['Suspended loads, crane lifts and helicopter deliveries', 'Fires in corridors, workshops and open sites, with working extinguishers', 'Safety harness fitting and work at height', 'Vehicle movement and traffic control on site', 'Immediate feedback and performance evaluation', 'Arabic guidance panels inside the scene'],
-    tech: ['Unity', 'C#', 'XR Interaction Toolkit', '3D simulation'], platform: 'Meta Quest 2 / Quest 3',
-    playlist: 'PLc_OpkRbsShEcOQ8Jeg7iE_-iAltuBB4S',
-    videos: [['IXW6vloB19s', 'Scenario 2: corridor fire'], ['o7ZBjYvGEGE', 'Scenario 1: suspended loads'], ['Fe5ZD_MUOkc', 'Scenario 3: site traffic'], ['KwDTYT6mPlM', 'Scenario 4: workshop fire'], ['ZMOjCYAuDac', 'Scenario 5: crane lifting'], ['Ro7wivzae3M', 'Scenario 6: putting out a site fire'], ['ytReBPiBqG0', 'Scenario 7: harness and work at height'], ['mLGUE30uVF8', 'Scenario 8: open-site fire'], ['NsU-1i0kNgc', 'Scenario 9: helicopter load'], ['Mo5eMm2-Bpg', 'Scenario 10: vehicles on site']]
+    id: 'teknoverse-chemistry', title: 'TeknoVerse Chemistry Lab', year: '2026', cats: ['education'], runs: ['pc', 'vr', 'mobile'], wide: true,
+    summary: 'Five hands-on chemistry experiments in Arabic, each with a guided mode, a free-practice mode and a quiz.',
+    details: 'A virtual school laboratory where students handle droppers, flasks, gas valves and burners with their own hands. Guided mode walks them through every step with floating prompts and progress. Free mode removes the prompts and lets them run the experiment alone. A quiz on the classroom board then checks what they understood.',
+    features: ['Formation of a precipitate', 'Baking soda and vinegar', 'Evolution of a gas', 'Burning magnesium ribbon in air', 'Oxidation and reduction', 'Live fill levels, measured volumes and valve states', 'Multiple-choice quiz with scoring for every experiment'],
+    tech: ['Unity', 'C#', 'VR hand interaction', 'Arabic UI'],
+    playlist: 'PLKOAoJ2-n85g',
+    videos: [['ryZUk14bbJM', 'Baking soda and vinegar: free mode'], ['ZA7MFm3FNtE', 'Baking soda and vinegar: guided mode'], ['e7E__eik9L8', 'Baking soda and vinegar: quiz'], ['UHhcA5PcvsI', 'Gas evolution: guided mode'], ['5dwRZQDxUhI', 'Gas evolution: free mode'], ['TGmIhwoiCk0', 'Gas evolution: quiz'], ['ZS14Z-fhvxI', 'Magnesium ribbon: guided mode'], ['jnL7SgKDmwM', 'Magnesium ribbon: free mode'], ['RRJ0vVMk-1s', 'Magnesium ribbon: quiz'], ['y78HnZ5dfuA', 'Oxidation and reduction: guided mode'], ['NRpzjLmhATA', 'Oxidation and reduction: free mode'], ['0dTfxXhjJH4', 'Oxidation and reduction: quiz'], ['VXJSjLfAZCE', 'Precipitate: guided mode'], ['qj1BWHaGuao', 'Precipitate: free mode'], ['_kXp0PxAYVA', 'Precipitate: quiz']]
   },
   {
-    id: 'teknoverse', title: 'TeknoVerse Virtual Classroom', year: '2026', cats: ['education', 'multiplayer'], runs: ['pc', 'vr', 'mobile'],
+    id: 'teknoverse', title: 'TeknoVerse Virtual Classroom', year: '2026', cats: ['education', 'multiplayer'], runs: ['pc', 'vr', 'mobile'], wide: true,
     summary: 'A shared VR classroom where teacher and students meet as avatars around the same 3D models.',
     details: 'An Arabic education platform for teaching together in VR. The teacher writes on a smart board, brings 3D models in from a library and decides what each student is allowed to do. Mixed reality places the same models in the real classroom.',
     features: ['Multiplayer sessions with named avatars', 'Interactive whiteboard for explanations and notes', '3D content library', 'Teacher-controlled permissions', 'Mixed reality mode'],
@@ -49,13 +49,13 @@ const PROJECTS = [
     videos: [['zwlpLWzXCE4', 'Learning together in multiplayer'], ['ELrxXy4kOYg', '3D content library'], ['y96ieuXASfM', 'Interactive whiteboard'], ['tIknCDHrjks', 'Permissions system'], ['oXmxA6Iz5os', 'Mixed reality']]
   },
   {
-    id: 'world-defense', title: 'World Defense Show', year: '2022–2023', cats: ['experience', 'game'], runs: ['pc', 'vr'],
-    summary: 'Man a vehicle-mounted gun in the desert, clear a building and fly in a jet cockpit.',
-    details: 'A fast VR shooter in which players defend positions against waves of enemies using several weapons and military vehicles. It combines physical weapon handling with vehicle sequences, a shooting range and a flight experience.',
-    features: ['Realistic weapon handling and shooting', 'Military trucks with mounted guns', 'Enemy AI in waves', 'Jet cockpit flight experience', 'Arabic in-game menus'],
-    tech: ['Unity', 'C#', 'XR Interaction Toolkit', 'Enemy AI', 'Physics'], platform: 'Meta Quest 2 / Quest 3',
-    playlist: 'PLc_OpkRbsShHNpvx48lo05xOxTiBQ-rXN',
-    videos: [['RJ06xrDZ-Jk', 'Mounted gun and building clearance'], ['JyyL4blG_KI', 'Part 1: desert convoy and flight'], ['CmwXgJ6xEwY', 'Part 2: shooting range and menus']]
+    id: 'science-lessons', title: 'VR Science Lessons', year: '2024', cats: ['education'], runs: ['vr'], wide: true,
+    summary: 'Fifteen full lessons in physics, chemistry and biology, led by a virtual teacher in a room that changes to suit the topic.',
+    details: 'A complete set of interactive lessons for school science. A virtual teacher explains each idea while the student handles the experiment, whether that is racing a toy car to read its motion, weighing the products of a reaction or standing inside an animal cell. Lessons close with questions on what was covered.',
+    features: ['Physics: waves, motion, forces, kinetic particle theory', 'Chemistry: states of matter, bonding, reactions, energetics, simple molecules', 'Biology: cells, enzymes, biological molecules, gas exchange, transport, nervous system', 'Animated virtual teachers', 'Built-in lesson quizzes'],
+    tech: ['Unity', 'C#', 'VR interaction', 'Character animation'],
+    playlist: 'PLc_OpkRbsShETewOUjeKx7Iu3zP_DCnzF',
+    videos: [['f4khGpy-Lbs', 'Physics: forces'], ['CFbJPhDQh28', 'Physics: motion'], ['eRnwtw1dzus', 'Physics: waves'], ['q1TJUcCt-pg', 'Physics: kinetic particle theory'], ['5t_ifbVag78', 'Chemistry: states of matter'], ['jpiwE-9SGFw', 'Chemistry: chemical reactions'], ['T5dQOtc3RuY', 'Chemistry: chemical energetics'], ['AGesW_fUKck', 'Chemistry: chemical bonding'], ['9pBArGkicIo', 'Chemistry: simple molecules and covalent bonds'], ['Vxe-ey3E68o', 'Biology: animal cell'], ['GhkxGsIY3ic', 'Biology: nervous system'], ['adfcPm3CiQw', 'Biology: gas exchange'], ['IqFujIOmVCI', 'Biology: movement in and out of the cell'], ['dCkGkFwTo9s', 'Biology: enzymes'], ['SGYuYjMwPEo', 'Biology: biological molecules']]
   },
   {
     id: 'anatomy', title: 'VR Human Anatomy Lab', year: '2022', cats: ['education'], runs: ['vr'], wide: true,
@@ -67,12 +67,13 @@ const PROJECTS = [
     videos: [['fMKIuPp3puQ', 'Heart'], ['6HHYo1G1KxM', 'Brain'], ['Z-3JvbaSsog', 'Skeleton'], ['7RP44z1JXdg', '360° operating-room video']]
   },
   {
-    id: 'infillion', title: 'Infillion Sci-Fi Showroom', year: '2022', cats: ['experience'], runs: ['vr'],
-    summary: 'A branded space station with interactive ads, a shopping wall and a chess corner.',
-    details: 'An Infillion-branded VR showroom set in space. Visitors walk through a futuristic lounge, watch video content and drag products from a screen into a virtual cart.',
-    features: ['Branded sci-fi environment', 'Drag-and-drop shopping screen', 'Video walls', 'Free exploration'],
-    tech: ['Unity', 'C#', 'VR interaction', 'Environment lighting'],
-    videos: [['M6Yt3nRYdIo', 'Showroom tour']]
+    id: 'world-defense', title: 'World Defense Show', year: '2022–2023', cats: ['experience', 'game'], runs: ['pc', 'vr'],
+    summary: 'Man a vehicle-mounted gun in the desert, clear a building and fly in a jet cockpit.',
+    details: 'A fast VR shooter in which players defend positions against waves of enemies using several weapons and military vehicles. It combines physical weapon handling with vehicle sequences, a shooting range and a flight experience.',
+    features: ['Realistic weapon handling and shooting', 'Military trucks with mounted guns', 'Enemy AI in waves', 'Jet cockpit flight experience', 'Arabic in-game menus'],
+    tech: ['Unity', 'C#', 'XR Interaction Toolkit', 'Enemy AI', 'Physics'], platform: 'Meta Quest 2 / Quest 3',
+    playlist: 'PLc_OpkRbsShHNpvx48lo05xOxTiBQ-rXN',
+    videos: [['RJ06xrDZ-Jk', 'Mounted gun and building clearance'], ['JyyL4blG_KI', 'Part 1: desert convoy and flight'], ['CmwXgJ6xEwY', 'Part 2: shooting range and menus']]
   },
   {
     id: 'fire-fighting', title: 'VR Fire Fighting', year: '2022', cats: ['training'], runs: ['vr'],
@@ -81,15 +82,6 @@ const PROJECTS = [
     features: ['Extinguisher handling with both hands', 'Fire that responds to the learner', 'Progress gauge in the scene', 'Teleport movement and on-controller hints'],
     tech: ['Unity', 'C#', 'VR interaction', 'Particle effects'],
     videos: [['DPzZJYSy83I', 'Full exercise']]
-  },
-  {
-    id: 'science-lessons', title: 'VR Science Lessons', year: '2024', cats: ['education'], runs: ['vr'],
-    summary: 'Fifteen full lessons in physics, chemistry and biology, led by a virtual teacher in a room that changes to suit the topic.',
-    details: 'A complete set of interactive lessons for school science. A virtual teacher explains each idea while the student handles the experiment, whether that is racing a toy car to read its motion, weighing the products of a reaction or standing inside an animal cell. Lessons close with questions on what was covered.',
-    features: ['Physics: waves, motion, forces, kinetic particle theory', 'Chemistry: states of matter, bonding, reactions, energetics, simple molecules', 'Biology: cells, enzymes, biological molecules, gas exchange, transport, nervous system', 'Animated virtual teachers', 'Built-in lesson quizzes'],
-    tech: ['Unity', 'C#', 'VR interaction', 'Character animation'],
-    playlist: 'PLc_OpkRbsShETewOUjeKx7Iu3zP_DCnzF',
-    videos: [['f4khGpy-Lbs', 'Physics: forces'], ['CFbJPhDQh28', 'Physics: motion'], ['eRnwtw1dzus', 'Physics: waves'], ['q1TJUcCt-pg', 'Physics: kinetic particle theory'], ['5t_ifbVag78', 'Chemistry: states of matter'], ['jpiwE-9SGFw', 'Chemistry: chemical reactions'], ['T5dQOtc3RuY', 'Chemistry: chemical energetics'], ['AGesW_fUKck', 'Chemistry: chemical bonding'], ['9pBArGkicIo', 'Chemistry: simple molecules and covalent bonds'], ['Vxe-ey3E68o', 'Biology: animal cell'], ['GhkxGsIY3ic', 'Biology: nervous system'], ['adfcPm3CiQw', 'Biology: gas exchange'], ['IqFujIOmVCI', 'Biology: movement in and out of the cell'], ['dCkGkFwTo9s', 'Biology: enzymes'], ['SGYuYjMwPEo', 'Biology: biological molecules']]
   },
   {
     id: 'cpr', title: 'VR CPR Training Simulator', year: '2022', cats: ['training'], runs: ['vr'],
@@ -118,15 +110,6 @@ const PROJECTS = [
     videos: [['7dP8ykAb_eo', 'Chemistry: crystal lattice'], ['7_Dm00PIACQ', 'Chemistry: molecules'], ['kelC2Ap8StM', 'Chemistry: ionic bond'], ['4C6k-5hEv9M', 'Biology: animal cell'], ['TkrJi8SWSys', 'Biology: plant cell'], ['eTihRH1suGs', 'Biology: osmosis'], ['srS7auIB9Is', 'Biology: diffusion'], ['ogCzBwXYpQo', 'Biology: active transport'], ['8MRlLSEBCGc', 'Physics: forces'], ['Z7tgButsuNY', 'Physics: motion']]
   },
   {
-    id: 'teknoverse-chemistry', title: 'TeknoVerse Chemistry Lab', year: '2026', cats: ['education'], runs: ['pc', 'vr', 'mobile'],
-    summary: 'Five hands-on chemistry experiments in Arabic, each with a guided mode, a free-practice mode and a quiz.',
-    details: 'A virtual school laboratory where students handle droppers, flasks, gas valves and burners with their own hands. Guided mode walks them through every step with floating prompts and progress. Free mode removes the prompts and lets them run the experiment alone. A quiz on the classroom board then checks what they understood.',
-    features: ['Formation of a precipitate', 'Baking soda and vinegar', 'Evolution of a gas', 'Burning magnesium ribbon in air', 'Oxidation and reduction', 'Live fill levels, measured volumes and valve states', 'Multiple-choice quiz with scoring for every experiment'],
-    tech: ['Unity', 'C#', 'VR hand interaction', 'Arabic UI'],
-    playlist: 'PLKOAoJ2-n85g',
-    videos: [['ryZUk14bbJM', 'Baking soda and vinegar: free mode'], ['ZA7MFm3FNtE', 'Baking soda and vinegar: guided mode'], ['e7E__eik9L8', 'Baking soda and vinegar: quiz'], ['UHhcA5PcvsI', 'Gas evolution: guided mode'], ['5dwRZQDxUhI', 'Gas evolution: free mode'], ['TGmIhwoiCk0', 'Gas evolution: quiz'], ['ZS14Z-fhvxI', 'Magnesium ribbon: guided mode'], ['jnL7SgKDmwM', 'Magnesium ribbon: free mode'], ['RRJ0vVMk-1s', 'Magnesium ribbon: quiz'], ['y78HnZ5dfuA', 'Oxidation and reduction: guided mode'], ['NRpzjLmhATA', 'Oxidation and reduction: free mode'], ['0dTfxXhjJH4', 'Oxidation and reduction: quiz'], ['VXJSjLfAZCE', 'Precipitate: guided mode'], ['qj1BWHaGuao', 'Precipitate: free mode'], ['_kXp0PxAYVA', 'Precipitate: quiz']]
-  },
-  {
     id: 'golf-ar', title: 'E2O Green AR Golf App', year: '2022', cats: ['ar'], runs: ['mobile'],
     summary: 'A golf course companion that maps the course onto the grass, guides ground staff and adds AR mini-games.',
     details: 'A mobile AR app for golf courses, presented with the line “Augment your turf experience”. Staff follow AR arrows to their next task on the course, while players can place a miniature course map with a moving golf cart or play a ball-catching game.',
@@ -136,12 +119,29 @@ const PROJECTS = [
     videos: [['EiZmvEQSLy8', 'Life-size golfer'], ['aTicY0aD11g', 'Course map in AR'], ['GVZTLN3Sn-s', 'App overview'], ['dvscDkM-awo', 'Staff tasking'], ['U_fExC1zMpA', 'Catch the Ball'], ['9-qfVzJvtXw', 'App walkthrough']]
   },
   {
+    id: 'infillion', title: 'Infillion Sci-Fi Showroom', year: '2022', cats: ['experience'], runs: ['vr'],
+    summary: 'A branded space station with interactive ads, a shopping wall and a chess corner.',
+    details: 'An Infillion-branded VR showroom set in space. Visitors walk through a futuristic lounge, watch video content and drag products from a screen into a virtual cart.',
+    features: ['Branded sci-fi environment', 'Drag-and-drop shopping screen', 'Video walls', 'Free exploration'],
+    tech: ['Unity', 'C#', 'VR interaction', 'Environment lighting'],
+    videos: [['M6Yt3nRYdIo', 'Showroom tour']]
+  },
+  {
     id: 'car-360', title: 'VR 360 Car Driving', year: '2023', cats: ['experience'], runs: ['vr'],
     summary: 'Sit in a Ford-branded cabin, pick a famous road and choose the music for the drive.',
     details: 'A virtual test drive that places a detailed 3D car interior inside 360° footage. The passenger chooses a route such as the Golden Gate Bridge and a music genre, then takes the ride.',
     features: ['Detailed 3D car interior', 'Several 360° routes', 'Music selection by genre', 'Ray-based menu'],
     tech: ['Unity', 'C#', '360° video', 'VR UI'],
     videos: [['JLkQXDJBuMU', 'Route selection and drive']]
+  },
+  {
+    id: 'safety-hazards', title: 'Safety Hazards Training', year: '2022', cats: ['training'], runs: ['pc', 'vr', 'mobile'],
+    summary: 'Ten construction-site scenarios where trainees spot a hazard, hear the correct procedure from a virtual supervisor, then carry it out themselves.',
+    details: 'A training simulator for employees, engineers and site workers, and the largest project from my full-time years. It recreates the risks of industrial, construction and operational workplaces so that people can practise the safe response without real danger. An Arabic-speaking supervisor introduces each scenario and the trainee can replay the explanation.',
+    features: ['Suspended loads, crane lifts and helicopter deliveries', 'Fires in corridors, workshops and open sites, with working extinguishers', 'Safety harness fitting and work at height', 'Vehicle movement and traffic control on site', 'Immediate feedback and performance evaluation', 'Arabic guidance panels inside the scene'],
+    tech: ['Unity', 'C#', 'XR Interaction Toolkit', '3D simulation'], platform: 'Meta Quest 2 / Quest 3',
+    playlist: 'PLc_OpkRbsShEcOQ8Jeg7iE_-iAltuBB4S',
+    videos: [['IXW6vloB19s', 'Scenario 2: corridor fire'], ['o7ZBjYvGEGE', 'Scenario 1: suspended loads'], ['Fe5ZD_MUOkc', 'Scenario 3: site traffic'], ['KwDTYT6mPlM', 'Scenario 4: workshop fire'], ['ZMOjCYAuDac', 'Scenario 5: crane lifting'], ['Ro7wivzae3M', 'Scenario 6: putting out a site fire'], ['ytReBPiBqG0', 'Scenario 7: harness and work at height'], ['mLGUE30uVF8', 'Scenario 8: open-site fire'], ['NsU-1i0kNgc', 'Scenario 9: helicopter load'], ['Mo5eMm2-Bpg', 'Scenario 10: vehicles on site']]
   },
   {
     id: 'vr-park', title: 'Themed Park', year: '2023', cats: ['experience', 'game'], runs: ['pc', 'vr', 'mobile'],
