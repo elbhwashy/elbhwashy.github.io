@@ -31,15 +31,6 @@ const DEVICES = [
 
 const PROJECTS = [
   {
-    id: 'teknoverse-chemistry', title: 'TeknoVerse Chemistry Lab', year: '2026', cats: ['education'], runs: ['pc', 'vr', 'mobile'], wide: true,
-    summary: 'Five hands-on chemistry experiments in Arabic, each with a guided mode, a free-practice mode and a quiz.',
-    details: 'A virtual school laboratory where students handle droppers, flasks, gas valves and burners with their own hands. Guided mode walks them through every step with floating prompts and progress. Free mode removes the prompts and lets them run the experiment alone. A quiz on the classroom board then checks what they understood.',
-    features: ['Formation of a precipitate', 'Baking soda and vinegar', 'Evolution of a gas', 'Burning magnesium ribbon in air', 'Oxidation and reduction', 'Live fill levels, measured volumes and valve states', 'Multiple-choice quiz with scoring for every experiment'],
-    tech: ['Unity', 'C#', 'VR hand interaction', 'Arabic UI'],
-    playlist: 'PLKOAoJ2-n85g',
-    videos: [['ryZUk14bbJM', 'Baking soda and vinegar: free mode'], ['ZA7MFm3FNtE', 'Baking soda and vinegar: guided mode'], ['e7E__eik9L8', 'Baking soda and vinegar: quiz'], ['UHhcA5PcvsI', 'Gas evolution: guided mode'], ['5dwRZQDxUhI', 'Gas evolution: free mode'], ['TGmIhwoiCk0', 'Gas evolution: quiz'], ['ZS14Z-fhvxI', 'Magnesium ribbon: guided mode'], ['jnL7SgKDmwM', 'Magnesium ribbon: free mode'], ['RRJ0vVMk-1s', 'Magnesium ribbon: quiz'], ['y78HnZ5dfuA', 'Oxidation and reduction: guided mode'], ['NRpzjLmhATA', 'Oxidation and reduction: free mode'], ['0dTfxXhjJH4', 'Oxidation and reduction: quiz'], ['VXJSjLfAZCE', 'Precipitate: guided mode'], ['qj1BWHaGuao', 'Precipitate: free mode'], ['_kXp0PxAYVA', 'Precipitate: quiz']]
-  },
-  {
     id: 'teknoverse', title: 'TeknoVerse Virtual Classroom', year: '2026', cats: ['education', 'multiplayer'], runs: ['pc', 'vr', 'mobile'], wide: true,
     summary: 'A shared VR classroom where teacher and students meet as avatars around the same 3D models.',
     details: 'An Arabic education platform for teaching together in VR. The teacher writes on a smart board, brings 3D models in from a library and decides what each student is allowed to do. Mixed reality places the same models in the real classroom.',
@@ -47,15 +38,6 @@ const PROJECTS = [
     tech: ['Unity', 'C#', 'Multiplayer networking', 'Mixed reality'],
     playlist: 'PLc_OpkRbsShG8T7Xi0bIxeUQctNorW3HG',
     videos: [['zwlpLWzXCE4', 'Learning together in multiplayer'], ['ELrxXy4kOYg', '3D content library'], ['y96ieuXASfM', 'Interactive whiteboard'], ['tIknCDHrjks', 'Permissions system'], ['oXmxA6Iz5os', 'Mixed reality']]
-  },
-  {
-    id: 'science-lessons', title: 'VR Science Lessons', year: '2024', cats: ['education'], runs: ['vr'], wide: true,
-    summary: 'Fifteen full lessons in physics, chemistry and biology, led by a virtual teacher in a room that changes to suit the topic.',
-    details: 'A complete set of interactive lessons for school science. A virtual teacher explains each idea while the student handles the experiment, whether that is racing a toy car to read its motion, weighing the products of a reaction or standing inside an animal cell. Lessons close with questions on what was covered.',
-    features: ['Physics: waves, motion, forces, kinetic particle theory', 'Chemistry: states of matter, bonding, reactions, energetics, simple molecules', 'Biology: cells, enzymes, biological molecules, gas exchange, transport, nervous system', 'Animated virtual teachers', 'Built-in lesson quizzes'],
-    tech: ['Unity', 'C#', 'VR interaction', 'Character animation'],
-    playlist: 'PLc_OpkRbsShETewOUjeKx7Iu3zP_DCnzF',
-    videos: [['f4khGpy-Lbs', 'Physics: forces'], ['CFbJPhDQh28', 'Physics: motion'], ['eRnwtw1dzus', 'Physics: waves'], ['q1TJUcCt-pg', 'Physics: kinetic particle theory'], ['5t_ifbVag78', 'Chemistry: states of matter'], ['jpiwE-9SGFw', 'Chemistry: chemical reactions'], ['T5dQOtc3RuY', 'Chemistry: chemical energetics'], ['AGesW_fUKck', 'Chemistry: chemical bonding'], ['9pBArGkicIo', 'Chemistry: simple molecules and covalent bonds'], ['Vxe-ey3E68o', 'Biology: animal cell'], ['GhkxGsIY3ic', 'Biology: nervous system'], ['adfcPm3CiQw', 'Biology: gas exchange'], ['IqFujIOmVCI', 'Biology: movement in and out of the cell'], ['dCkGkFwTo9s', 'Biology: enzymes'], ['SGYuYjMwPEo', 'Biology: biological molecules']]
   },
   {
     id: 'anatomy', title: 'VR Human Anatomy Lab', year: '2022', cats: ['education'], runs: ['vr'], wide: true,
@@ -117,6 +99,24 @@ const PROJECTS = [
     tech: ['Unity', 'C#', 'Mobile AR', 'Plane detection'], platform: 'Phones and tablets',
     playlist: 'PLc_OpkRbsShF4G_-KxRsNAaS5f5WLuKfB',
     videos: [['EiZmvEQSLy8', 'Life-size golfer'], ['aTicY0aD11g', 'Course map in AR'], ['GVZTLN3Sn-s', 'App overview'], ['dvscDkM-awo', 'Staff tasking'], ['U_fExC1zMpA', 'Catch the Ball'], ['9-qfVzJvtXw', 'App walkthrough']]
+  },
+  {
+    id: 'teknoverse-chemistry', title: 'TeknoVerse Chemistry Lab', year: '2026', cats: ['education'], runs: ['pc', 'vr', 'mobile'], wide: true,
+    summary: 'Five hands-on chemistry experiments in Arabic, each with a guided mode, a free-practice mode and a quiz.',
+    details: 'A virtual school laboratory where students handle droppers, flasks, gas valves and burners with their own hands. Guided mode walks them through every step with floating prompts and progress. Free mode removes the prompts and lets them run the experiment alone. A quiz on the classroom board then checks what they understood.',
+    features: ['Formation of a precipitate', 'Baking soda and vinegar', 'Evolution of a gas', 'Burning magnesium ribbon in air', 'Oxidation and reduction', 'Live fill levels, measured volumes and valve states', 'Multiple-choice quiz with scoring for every experiment'],
+    tech: ['Unity', 'C#', 'VR hand interaction', 'Arabic UI'],
+    playlist: 'PLKOAoJ2-n85g',
+    videos: [['ryZUk14bbJM', 'Baking soda and vinegar: free mode'], ['ZA7MFm3FNtE', 'Baking soda and vinegar: guided mode'], ['e7E__eik9L8', 'Baking soda and vinegar: quiz'], ['UHhcA5PcvsI', 'Gas evolution: guided mode'], ['5dwRZQDxUhI', 'Gas evolution: free mode'], ['TGmIhwoiCk0', 'Gas evolution: quiz'], ['ZS14Z-fhvxI', 'Magnesium ribbon: guided mode'], ['jnL7SgKDmwM', 'Magnesium ribbon: free mode'], ['RRJ0vVMk-1s', 'Magnesium ribbon: quiz'], ['y78HnZ5dfuA', 'Oxidation and reduction: guided mode'], ['NRpzjLmhATA', 'Oxidation and reduction: free mode'], ['0dTfxXhjJH4', 'Oxidation and reduction: quiz'], ['VXJSjLfAZCE', 'Precipitate: guided mode'], ['qj1BWHaGuao', 'Precipitate: free mode'], ['_kXp0PxAYVA', 'Precipitate: quiz']]
+  },
+  {
+    id: 'science-lessons', title: 'VR Science Lessons', year: '2024', cats: ['education'], runs: ['vr'], wide: true,
+    summary: 'Fifteen full lessons in physics, chemistry and biology, led by a virtual teacher in a room that changes to suit the topic.',
+    details: 'A complete set of interactive lessons for school science. A virtual teacher explains each idea while the student handles the experiment, whether that is racing a toy car to read its motion, weighing the products of a reaction or standing inside an animal cell. Lessons close with questions on what was covered.',
+    features: ['Physics: waves, motion, forces, kinetic particle theory', 'Chemistry: states of matter, bonding, reactions, energetics, simple molecules', 'Biology: cells, enzymes, biological molecules, gas exchange, transport, nervous system', 'Animated virtual teachers', 'Built-in lesson quizzes'],
+    tech: ['Unity', 'C#', 'VR interaction', 'Character animation'],
+    playlist: 'PLc_OpkRbsShETewOUjeKx7Iu3zP_DCnzF',
+    videos: [['f4khGpy-Lbs', 'Physics: forces'], ['CFbJPhDQh28', 'Physics: motion'], ['eRnwtw1dzus', 'Physics: waves'], ['q1TJUcCt-pg', 'Physics: kinetic particle theory'], ['5t_ifbVag78', 'Chemistry: states of matter'], ['jpiwE-9SGFw', 'Chemistry: chemical reactions'], ['T5dQOtc3RuY', 'Chemistry: chemical energetics'], ['AGesW_fUKck', 'Chemistry: chemical bonding'], ['9pBArGkicIo', 'Chemistry: simple molecules and covalent bonds'], ['Vxe-ey3E68o', 'Biology: animal cell'], ['GhkxGsIY3ic', 'Biology: nervous system'], ['adfcPm3CiQw', 'Biology: gas exchange'], ['IqFujIOmVCI', 'Biology: movement in and out of the cell'], ['dCkGkFwTo9s', 'Biology: enzymes'], ['SGYuYjMwPEo', 'Biology: biological molecules']]
   },
   {
     id: 'infillion', title: 'Infillion Sci-Fi Showroom', year: '2022', cats: ['experience'], runs: ['vr'],
