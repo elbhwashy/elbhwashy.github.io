@@ -17,6 +17,28 @@
     if (id && !still(id) && !e.target.dataset.tried) { e.target.dataset.tried = 1; e.target.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`; }
   }, true);
 
+  /* Visit counter: page views, opened projects and contact clicks. The visitor's details are never put in the names.
+     To leave your own visits out, open the site once in each browser with #toggle-goatcounter at the end of the address. */
+  const waiting = [];
+  const send = e => window.goatcounter?.count ? window.goatcounter.count(e) : waiting.push(e);
+  const track = (path, title) => { if (GOATCOUNTER) send({ path, title, event: true }); };
+  if (GOATCOUNTER) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://gc.zgo.at/count.js';
+    s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+    s.onload = () => waiting.splice(0).forEach(send);
+    document.head.append(s);
+  }
+  const places = [[/^mailto:/, 'Email'], [/^tel:/, 'Call'], [/\/\/wa\.me\//, 'WhatsApp'], [/linkedin\.com/, 'LinkedIn'], [/upwork\.com/, 'Upwork'], [/fiverr\.com/, 'Fiverr'], [/youtube\.com/, 'YouTube']];
+  const clicked = e => {
+    const a = e.target.closest?.('a[href]');
+    const place = a && e.button !== 2 && places.find(([r]) => r.test(a.href))?.[1];
+    if (place) track(`click-${place.toLowerCase()}`, `Clicked ${place}`);
+  };
+  document.addEventListener('click', clicked);
+  document.addEventListener('auxclick', clicked);  // middle click opens a new tab
+
   /* Hero wall: stills from the projects on the inside of a cylinder */
   const wallIds = ['jpiwE-9SGFw', 'Fe5ZD_MUOkc', 'zJ9kE96w7b0', '7dP8ykAb_eo', 'DPzZJYSy83I', 'M6Yt3nRYdIo', 'CFbJPhDQh28', 'ZMOjCYAuDac', 'ZJ5YdQ1VIFU',
     'IqFujIOmVCI', '7lfoloxfQsg', 'fMKIuPp3puQ', 'zwlpLWzXCE4', 'Ro7wivzae3M', 'Vxe-ey3E68o', 'xFmmmPALiPU', 'RJ06xrDZ-Jk', 'P1O8cq7p3gE',
@@ -153,6 +175,7 @@
     const p = PROJECTS.find(x => x.id === id);
     if (!p) return;
     open = p;
+    track(`project-${id}`, `Opened ${p.title}`);
     $('#d-title').textContent = p.title;
     $('#listhead').textContent = count(p);
     $('#list').innerHTML = p.videos.map(([v, l]) => `<li><button type="button" data-video="${v}">${img(v)}<span>${esc(l)}<small>${time(v)}</small></span></button></li>`).join('');

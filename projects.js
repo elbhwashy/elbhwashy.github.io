@@ -10,6 +10,9 @@ const CONTACT = {
   linkedin: 'https://www.linkedin.com/in/sobhyelbhwashy/'
 };
 
+/* Visit counter: the account name from goatcounter.com. Empty means nothing is counted. */
+const GOATCOUNTER = 'sobhyelbhwashy';
+
 const CATEGORIES = [
   ['all', 'All work'],
   ['training', 'VR training'],
